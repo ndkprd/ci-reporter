@@ -1,0 +1,9 @@
+---
+
+variables:
+  CI_GO_PROJECT_PATH: ./cmd/
+
+include:
+  - project: endekasoft/ci
+    file: /gitlab-ci/go-docker.gitlab-ci.yml
+    ref: main

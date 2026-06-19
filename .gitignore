@@ -1,0 +1,30 @@
+# Binaries
+ci-reporter
+ci-reporter.exe
+
+# Non-defaults
+templates/
+!cmd/templates/
+
+# Go
+*.test
+*.out
+vendor/
+
+# Bun / Docusaurus
+node_modules/
+build/
+.docusaurus/
+.cache-loader/
+bun.lockb
+
+# IDEs
+.agents/
+.claude/
+.codegraph/
+.impeccable/
+tests/
+
+# Irrelevant files.
+DESIGN.md
+PRODUCT.md
